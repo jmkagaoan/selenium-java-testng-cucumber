@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite Parallel" parallel="classes" thread-count = "2" verbose="2">
+
+<test name="Test CHROME">
+        <parameter name="browser" value="CHROME" />
+        <parameter name="environment" value="test" />
+        <classes>
+            <class
+                name="com.testng.test_runners.TestRunnerChrome1" />
+            <class
+                name="com.testng.test_runners.TestRunnerChrome2" />
+        </classes>
+    </test>
+</suite>
